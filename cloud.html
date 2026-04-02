@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamCloud - Vos épreuves en un clic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Exam<span>Cloud</span></div>
+            <div class="cloud-status">Service Cloud: PaaS Active</div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Trouvez vos anciennes épreuves</h1>
+            <p>Accédez instantanément à des milliers de sujets stockés sur le Cloud.</p>
+
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Matière, année ou niveau...">
+                <button onclick="searchExams()">Rechercher</button>
+            </div>
+        </section>
+
+        <section class="results" id="examGrid">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
